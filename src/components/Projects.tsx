@@ -6,25 +6,25 @@ const projects = [
     title: "GPT-2 Implementation from Scratch",
     description: "Complete GPT-2 architecture with custom tokenization and multi-head self-attention, achieving 97%+ accuracy on spam classification.",
     tags: ["PyTorch", "Transformers", "NLP", "Transfer Learning"],
-    github: "https://github.com/manishmandal"
+    github: "https://github.com/Manish3451/LLM-From-Scratch"
   },
   {
     title: "Multi-Document RAG Application",
     description: "Retrieval-Augmented Generation system enabling natural language querying across documents with semantic search.",
     tags: ["RAG", "ChromaDB", "OpenAI", "Streamlit"],
-    github: "https://github.com/manishmandal"
+    github: "https://github.com/Manish3451/Multi_Doc_Rag"
   },
   {
     title: "Book Recommendation Engine",
     description: "Semantic recommendation system using Word2Vec embeddings with 90%+ accuracy, deployed as containerized microservices.",
     tags: ["Word2Vec", "FastAPI", "Docker", "Render"],
-    github: "https://github.com/manishmandal"
+    github: "https://github.com/Manish3451/Book-Recommendation-System"
   },
   {
     title: "Seq2Seq with Bahdanau Attention",
     description: "Encoder-decoder architecture with attention mechanism achieving 95%+ accuracy with dynamic teacher forcing.",
     tags: ["PyTorch", "Attention", "Seq2Seq", "Deep Learning"],
-    github: "https://github.com/manishmandal"
+    github: "https://github.com/Manish3451/SequenceModels"
   }
 ];
 
