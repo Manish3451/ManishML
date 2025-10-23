@@ -28,7 +28,7 @@ const Hero = () => {
         </h1>
         
         <p className="text-xl md:text-2xl text-foreground/80 mb-8 max-w-3xl mx-auto leading-relaxed">
-          Specializing in LLM fine-tuning, production ML systems, and scalable MLOps infrastructure
+          Building ML systems from experimentation to deployment, with focus on LLMs and production workflows
         </p>
 
         <div className="flex flex-wrap gap-4 justify-center mb-12">
