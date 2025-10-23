@@ -47,6 +47,20 @@ const Hero = () => {
           >
             Get in Touch
           </Button>
+          <Button 
+            size="lg" 
+            variant="secondary"
+            className="font-semibold px-8"
+            asChild
+          >
+            <a 
+              href="https://drive.google.com/file/d/1fwRQZtQCaANTF7qeRsx20-CeA1elmFy_/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Download Resume
+            </a>
+          </Button>
         </div>
 
         {/* Social Links */}

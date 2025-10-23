@@ -6,7 +6,8 @@ const navItems = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Blog", href: "#blog" },
-  { label: "Contact", href: "#contact" }
+  { label: "Contact", href: "#contact" },
+  { label: "Resume", href: "https://drive.google.com/file/d/1fwRQZtQCaANTF7qeRsx20-CeA1elmFy_/view?usp=sharing", external: true }
 ];
 
 const Navigation = () => {
@@ -50,9 +51,13 @@ const Navigation = () => {
               key={item.label}
               href={item.href}
               onClick={(e) => {
-                e.preventDefault();
-                scrollToSection(item.href);
+                if (!item.external) {
+                  e.preventDefault();
+                  scrollToSection(item.href);
+                }
               }}
+              target={item.external ? "_blank" : undefined}
+              rel={item.external ? "noopener noreferrer" : undefined}
               className="text-foreground/80 hover:text-primary transition-colors font-medium cursor-pointer"
             >
               {item.label}
