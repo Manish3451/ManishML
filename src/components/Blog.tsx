@@ -2,19 +2,19 @@ import { BookOpen, Clock } from "lucide-react";
 
 const upcomingTopics = [
   {
-    title: "Fine-tuning LLMs with LoRA",
+    title: "Deep Learning Optimizers",
     category: "Deep Learning",
-    readTime: "8 min read"
+    readTime: "7 min read"
   },
   {
-    title: "MLOps Best Practices",
-    category: "Infrastructure",
-    readTime: "6 min read"
+    title: "Encoder to Decoder Seq2Seq with Bahdanau Attention",
+    category: "Deep Learning",
+    readTime: "12 min read"
   },
   {
-    title: "Building Production RAG Systems",
+    title: "Building LLM from Scratch Part 1",
     category: "LLMs",
-    readTime: "10 min read"
+    readTime: "15 min read"
   }
 ];
 
